@@ -18,7 +18,7 @@ export const COUNTRIES = {
   TR: { name: 'Türkiye', flag: '🇹🇷' },
 }
 
-export const AS_OF = 'August 2026'
+export const AS_OF = 'November 2026'
 
 export const PROGRAMS = [
   // ─────────────── Airlines ───────────────
@@ -143,21 +143,21 @@ export const PROGRAMS = [
     country: 'SA',
     unit: 'point',
     homeCurrency: 'SAR',
-    usd: { low: 0.005, median: 0.009, high: 0.013 },
-    confidence: 'provisional',
+    usd: { low: 0.00533, median: 0.00533, high: 0.00533 },
+    confidence: 'medium',
     blurb:
-      'Revenue-linked low-cost programme: points offset the base fare (taxes paid in cash), with no blackout dates. flynas publishes no fixed redemption rate, so this range is modelled.',
+      'Revenue-linked low-cost programme with a flat published rate: every 100 SMILE Points = SAR 2 off the base fare; taxes and fees are paid in cash. Earning is ≈1 point per SAR, so roughly a 2% return. Rate read from flynas’s own calculator page; pending live-browser confirmation.',
     bands: {
-      low: 'Extras: seats, bags, meals',
-      median: 'Typical fare redemptions',
-      high: 'High-fare dates & Business redemptions',
+      low: '100 pts = SAR 2 off base fare; taxes/fees in cash',
+      median: '100 pts = SAR 2 off base fare; taxes/fees in cash',
+      high: '100 pts = SAR 2 off base fare; taxes/fees in cash',
     },
     scenarios: [
-      { label: 'Fare redemptions (modelled)', detail: 'Earn ≈1 pt/SAR; redemption value modelled at SAR 0.02–0.05 per point', cpp: 0.9 },
+      { label: 'Fare redemption', detail: '100 SMILE Points = SAR 2 off base fare', cpp: 0.533 },
     ],
     sources: [
-      { label: 'flynas — redeem nasmiles', url: 'https://www.flynas.com/en/redeem-smiles' },
-      { label: 'PointCheckout nasmiles guide', url: 'https://www.pointcheckout.com/en/blog/vm7sch/all-you-need-to-know-about-the-nasmiles-rewards-program' },
+      { label: 'flynas — SMILE Points calculator', url: 'https://digital1.flynas.com/en/how-nasmiles-works' },
+      { label: 'flynas — about nasmiles', url: 'https://flynas.com/en/nasmiles/overview/about' },
     ],
   },
 
@@ -239,8 +239,8 @@ export const PROGRAMS = [
       { label: 'Extras & weak dates', detail: 'Upgrades and awards against discounted fares', cpp: 0.5 },
     ],
     sources: [
-      { label: 'Oasis Club — redemption table', url: 'https://oasisclub.kuwaitairways.com/en/SpendMiles/Pages/MilesRedemptionTable.aspx' },
-      { label: 'Oasis redemption table (PDF)', url: 'https://www.kuwaitairways.com/Documents/Redemption_Table_En_V0920.pdf' },
+      { label: 'Oasis Club — redemption table', url: 'https://kuwaitairways.com/en/Oasis/Pages/MilesRedemptionTable.aspx' },
+      { label: 'Oasis redemption table (PDF)', url: 'https://www.kuwaitairways.com/Documents/Redemption_Table_En_V0826.pdf' },
       { label: 'Oasis Club — FAQs', url: 'https://oasisclub.kuwaitairways.com/en/Contact/Pages/FAQs.aspx' },
     ],
   },
@@ -336,23 +336,23 @@ export const PROGRAMS = [
     country: 'AE',
     unit: 'point',
     homeCurrency: 'AED',
-    usd: { low: 0.0009, median: 0.00136, high: 0.0018 },
+    usd: { low: 0.00109, median: 0.00136, high: 0.00163 },
     confidence: 'medium',
     blurb:
-      'ADCB guidance puts 200,000 TouchPoints at roughly AED 1,000. Max partners and e-commerce partners redeem at better rates; the 2023 rate change trimmed standard merchants.',
+      'Rates from ADCB’s published schedule (effective 10 Oct 2023): TouchPoints Max and e-commerce partners redeem best at 8,333 TP = AED 50; in-store instant redemption is 10,000 TP = AED 50; bills, donations and Salik sit at 11,500 TP = AED 50; ADCB vouchers are the weakest at 50,000 TP = AED 200.',
     bands: {
-      low: 'Weaker voucher & merchant options',
-      median: 'Standard redemption (~AED 0.005 per point)',
-      high: 'TouchPoints Max & e-commerce partners',
+      low: 'ADCB vouchers (50,000 TP = AED 200)',
+      median: 'In-store instant redemption (10,000 TP = AED 50)',
+      high: 'TouchPoints Max & e-commerce partners (8,333 TP = AED 50)',
     },
     scenarios: [
-      { label: 'Weaker vouchers', detail: 'Post-2023 standard merchant rates', cpp: 0.09 },
-      { label: 'Standard redemption', detail: '≈200,000 TouchPoints = AED 1,000', cpp: 0.136 },
-      { label: 'Max partners', detail: 'Higher published rate at select partners', cpp: 0.18 },
+      { label: 'ADCB vouchers', detail: '50,000 TouchPoints = AED 200', cpp: 0.109 },
+      { label: 'In-store instant', detail: '10,000 TouchPoints = AED 50', cpp: 0.136 },
+      { label: 'Max & e-commerce partners', detail: '8,333 TouchPoints = AED 50', cpp: 0.163 },
     ],
     sources: [
+      { label: 'ADCB — TouchPoints redemption rates (Oct 2023 notice)', url: 'https://www.adcb.com/en/personal/general/tp-redemption-rates' },
       { label: 'ADCB — redeeming TouchPoints', url: 'https://www.adcb.com/en/get-in-touch/faqs/redeem-touchpoints/redeeming-the-touchPoints' },
-      { label: 'ADCB — rate changes', url: 'https://www.adcb.com/en/personal/general/tp-redemption-rates' },
     ],
   },
   {
@@ -500,23 +500,24 @@ export const PROGRAMS = [
     country: 'AE',
     unit: 'point',
     homeCurrency: 'AED',
-    usd: { low: 0.0017, median: 0.00218, high: 0.003 },
+    usd: { low: 0.00218, median: 0.00272, high: 0.00545 },
     confidence: 'high',
     blurb:
-      'Anchored at 125 points = AED 1 for cashback / pay-with-rewards. Converts into 40+ airline and hotel programmes (including Skywards), which is where the high end lives.',
+      'Airline and hotel transfers were discontinued on 1 April 2026, so value now comes from cash-style redemptions: Purchase with Rewards at 100 points = AED 1, e-vouchers/catalogue at 125 = AED 1, and — for Journey cardholders only — travel cashback at 50,000 points = AED 1,000.',
     bands: {
-      low: 'Catalogue merchandise & weaker vouchers',
-      median: 'Cashback / purchase with rewards (125 pts = AED 1)',
-      high: 'Airline & hotel transfers aimed at premium awards',
+      low: 'E-vouchers & catalogue (125 pts = AED 1)',
+      median: 'Purchase with Rewards (100 pts = AED 1)',
+      high: 'Journey card travel cashback (50 pts = AED 1) — Journey only',
     },
     scenarios: [
-      { label: 'Purchase with rewards', detail: '125 points = AED 1', cpp: 0.218 },
-      { label: 'Voucher catalogue', detail: 'Below-par merchandise pricing', cpp: 0.17 },
-      { label: 'Airline/hotel transfers', detail: '40+ partners incl. Skywards; premium awards', cpp: 0.3 },
+      { label: 'E-vouchers & catalogue', detail: '125 points = AED 1', cpp: 0.218 },
+      { label: 'Purchase with Rewards', detail: '100 points = AED 1', cpp: 0.272 },
+      { label: 'Journey travel cashback', detail: '50,000 points = AED 1,000 (Journey cards only)', cpp: 0.545 },
     ],
     sources: [
-      { label: 'Standard Chartered — 360° Rewards', url: 'https://www.sc.com/ae/360rewards/' },
+      { label: 'SC — transfer rewards (discontinued 1 Apr 2026)', url: 'https://www.sc.com/ae/transfer-rewards/' },
       { label: 'SC — purchase with rewards', url: 'https://www.sc.com/ae/credit-cards/purchase-with-rewards/' },
+      { label: 'SC — Journey credit card', url: 'https://www.sc.com/ae/credit-cards/journey/' },
     ],
   },
   {
@@ -527,23 +528,23 @@ export const PROGRAMS = [
     country: 'AE',
     unit: 'point',
     homeCurrency: 'AED',
-    usd: { low: 0.006, median: 0.009, high: 0.016 },
-    confidence: 'medium',
+    usd: { low: 0.00605, median: 0.00908, high: 0.0109 },
+    confidence: 'high',
     blurb:
-      'Strong per-point value: cash at 45:1, travel rebates at 30:1 (15,000 pts = AED 500, re-verified live), and Skywards transfers at 1,000 → 800 miles (devalued from 1:1).',
+      'Strong per-point value from Citi-published rates: cash rebate at 45 points = AED 1, Fly with Points at 30 = AED 1 (Premier) or 25 = AED 1 (Prestige, airline/hotel/travel spend, min 2,500 pts). Citi does not publish a Skywards transfer ratio, so transfers are not valued.',
     bands: {
-      low: 'Cash for points (45 points = AED 1)',
-      median: 'Travel rebate (15,000 points = AED 500)',
-      high: 'Skywards transfer into premium-cabin awards',
+      low: 'Cash rebate (45 points = AED 1)',
+      median: 'Premier Fly with Points (30 points = AED 1)',
+      high: 'Prestige Fly with Points (25 points = AED 1) — Prestige only',
     },
     scenarios: [
-      { label: 'Cash for points', detail: '45 points = AED 1', cpp: 0.605 },
-      { label: 'Travel rebate', detail: '15,000 points = AED 500 against travel spend', cpp: 0.907 },
-      { label: 'Skywards transfer · premium', detail: '1,000 → 800 miles into a ~2.0¢ award', cpp: 1.6 },
+      { label: 'Cash rebate', detail: '45 points = AED 1', cpp: 0.605 },
+      { label: 'Premier Fly with Points', detail: '30 points = AED 1 against travel spend', cpp: 0.908 },
+      { label: 'Prestige Fly with Points', detail: '25 points = AED 1 (Prestige cardholders only)', cpp: 1.089 },
     ],
     sources: [
-      { label: 'Citibank UAE — rewards & redemptions', url: 'https://www.citibank.ae/credit-cards/rewards-and-redemptions/rewards-rebate' },
-      { label: 'AwardWallet — Citi→Skywards rate change', url: 'https://awardwallet.com/blog/citi-emirates-transfer-rate/' },
+      { label: 'Citibank UAE — rewards & redemptions', url: 'https://citibank.ae/credit-cards/rewards-and-redemptions' },
+      { label: 'Citibank UAE — rewards rebate', url: 'https://www.citibank.ae/credit-cards/rewards-and-redemptions/rewards-rebate' },
     ],
   },
   {
@@ -716,22 +717,23 @@ export const PROGRAMS = [
     country: 'SA',
     unit: 'point',
     homeCurrency: 'SAR',
-    usd: { low: 0.024, median: 0.0267, high: 0.0267 },
-    confidence: 'high',
+    usd: { low: 0.0024, median: 0.00267, high: 0.00267 },
+    confidence: 'medium',
     blurb:
-      'Simple flat programme: every 1,000 Hassad points = SAR 100 voucher (redeemable from 1,000 points). Little upside beyond the flat rate, but no traps either.',
+      'Flat partner-redemption rate: 10,000 Hassad points = SAR 100 at Hassad partners, with earning at 1–2.5 points per SAR depending on card tier. Points expire 12 months after earning and cannot be converted to cash. A 10% discount campaign (9,000 pts = SAR 100) ran until 31 May 2026 and has ended.',
     bands: {
-      low: 'Haircut if voucher partners don’t match your spending',
-      median: 'Voucher redemption (1,000 pts = SAR 100)',
+      low: 'Haircut if Hassad partners don’t match your spending',
+      median: 'Partner redemption (10,000 pts = SAR 100)',
       high: 'Same flat rate — typical is the best case',
     },
     scenarios: [
-      { label: 'Voucher redemption', detail: '1,000 points = SAR 100', cpp: 2.67 },
-      { label: 'Partner-restricted haircut', detail: 'If Hassad Mall partners don’t fit your spending', cpp: 2.4 },
+      { label: 'Partner redemption', detail: '10,000 points = SAR 100', cpp: 0.267 },
+      { label: 'Partner-restricted haircut', detail: 'If Hassad partners don’t fit your spending', cpp: 0.24 },
     ],
     sources: [
-      { label: 'Riyad Bank — Hassad Rewards', url: 'https://www.riyadbank.com/personal-banking/hassad-rewards-program' },
-      { label: 'PointCheckout — Hassad programme', url: 'https://www.pointcheckout.com/en/blog/21981e/all-you-need-to-know-about-the-hassad-rewards-program' },
+      { label: 'Riyad Bank — Hassad redemption', url: 'https://www.riyadbank.com/farm-hassad' },
+      { label: 'Riyad Bank — Hassad T&C', url: 'https://www.riyadbank.com/documents/20121/6631715/Hasad-TC.pdf' },
+      { label: 'Riyad Bank — in-store redemption', url: 'https://www.riyadbank.com/hassad-in-store-redemption' },
     ],
   },
   {

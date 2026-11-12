@@ -74,10 +74,11 @@ those with the airline's entry, not a bank entry.
 
 **Deliberately not listed** (no published redemption rate anywhere, no reliable
 anchor to model from): QIB Absher, Dukhan Bank DAwards, Bank Albilad Mukafaat,
-Alinma Mazaya. RAKrewards, flynas nasmiles and Riyadh Air Sfeer are included
-but flagged `provisional` because their ranges are modelled, not published.
+Alinma Mazaya. RAKrewards and Riyadh Air Sfeer are included but flagged
+`provisional` because their ranges are modelled, not published.
 (EI SmartMiles, Gulf Air Falconflyer and Doha Miles graduated from provisional
-in the August 2026 refresh when published anchors appeared.)
+in the August 2026 refresh, flynas nasmiles in November 2026, when published
+anchors appeared.)
 
 **August 2026 refresh highlights:** Emirates Skywards' May 2026 devaluation
 (premium Classic/Upgrade Rewards +15%) trimmed the high end of Skywards and
@@ -85,6 +86,14 @@ every programme whose value derives from it (Amex UAE, Citi, CBD); FAB Rewards
 was heavily devalued (old AED 0.007 cashback rate withdrawn); Mashreq Vantage
 gained Qatar Avios (17:1) and Etihad (22:1) transfer partners, flipping its
 best-use guidance from cashback to Avios.
+
+**November 2026 refresh highlights:** Riyad Bank Hassad corrected ~10× down
+(live rate is 10,000 pts = SAR 100, not 1,000) and dropped to `medium`;
+flynas nasmiles left provisional on its published 100 pts = SAR 2 rate;
+Standard Chartered 360° lost airline/hotel transfers (ended 1 Apr 2026);
+Citi UAE re-anchored on its own published rates (no Skywards ratio is
+published, so transfers are no longer valued) and upgraded to `high`;
+ADCB TouchPoints low/high re-anchored on ADCB's published schedule.
 
 ## Docker
 

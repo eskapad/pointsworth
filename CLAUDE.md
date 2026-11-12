@@ -74,11 +74,12 @@ where tasks are independent:
   whole story.
 - Transfer ratios in the dataset (keep derived values consistent — the
   auditor checks): Mashreq→Skywards 32:1, →Etihad 22:1, →Avios 17:1 ·
-  CBD→Skywards/Etihad 20:1 · DIB→Avios/Etihad 20:1 · Citi UAE→Skywards
-  1000:800 · Amex UAE 2:1 · Amex KSA→AlFursan 2:1 · Mokafaa→AlFursan 18–24:1
+  CBD→Skywards/Etihad 20:1 · DIB→Avios/Etihad 20:1 · Amex UAE 2:1 ·
+  Amex KSA→AlFursan 2:1 · Mokafaa→AlFursan 18–24:1
   (recurring 30–50% bonuses) · FAB→Skywards 16:1, →Etihad 12:1 ·
   EI SmartMiles→Skywards 10:1, →Etihad 4:1 · SNB LAK→AlFursan 7:1 ·
-  Doha Miles→Avios 1:0.8.
+  Doha Miles→Avios 1:0.8. (Citi UAE publishes no
+  Skywards ratio — not valued; SC 360° transfers ended 1 Apr 2026.)
 - Co-brand cards (ENBD/EI Skywards, ADCB/ADIB Etihad, QNB/CBQ/Doha Bank Qatar
   Airways) earn airline miles directly → they are the airline's entry, never a
   new bank entry.
