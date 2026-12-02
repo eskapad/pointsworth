@@ -18,7 +18,7 @@ export const COUNTRIES = {
   TR: { name: 'Türkiye', flag: '🇹🇷' },
 }
 
-export const AS_OF = 'November 2026'
+export const AS_OF = 'December 2026'
 
 export const PROGRAMS = [
   // ─────────────── Airlines ───────────────
@@ -144,19 +144,19 @@ export const PROGRAMS = [
     unit: 'point',
     homeCurrency: 'SAR',
     usd: { low: 0.00533, median: 0.00533, high: 0.00533 },
-    confidence: 'medium',
+    confidence: 'provisional',
     blurb:
-      'Revenue-linked low-cost programme with a flat published rate: every 100 SMILE Points = SAR 2 off the base fare; taxes and fees are paid in cash. Earning is ≈1 point per SAR, so roughly a 2% return. Rate read from flynas’s own calculator page; pending live-browser confirmation.',
+      'Revenue-linked low-cost programme, now earning “Reward Miles”: miles offset the base fare only (taxes and fees in cash), with a 4,000-mile minimum and the miles needed set by each flight’s base fare. flynas no longer publishes the former 100 points = SAR 2 rate, so that figure is kept as an estimate until a fare priced in both cash and miles confirms it.',
     bands: {
-      low: '100 pts = SAR 2 off base fare; taxes/fees in cash',
-      median: '100 pts = SAR 2 off base fare; taxes/fees in cash',
-      high: '100 pts = SAR 2 off base fare; taxes/fees in cash',
+      low: 'Reward Miles off base fare (est. SAR 2 per 100); taxes/fees in cash',
+      median: 'Reward Miles off base fare (est. SAR 2 per 100); taxes/fees in cash',
+      high: 'Reward Miles off base fare (est. SAR 2 per 100); taxes/fees in cash',
     },
     scenarios: [
-      { label: 'Fare redemption', detail: '100 SMILE Points = SAR 2 off base fare', cpp: 0.533 },
+      { label: 'Fare redemption (est.)', detail: 'Reward Miles off base fare; former published rate 100 = SAR 2', cpp: 0.533 },
     ],
     sources: [
-      { label: 'flynas — SMILE Points calculator', url: 'https://digital1.flynas.com/en/how-nasmiles-works' },
+      { label: 'flynas — nasmiles terms (Reward Miles)', url: 'https://digital1.flynas.com/en/nasmiles-terms-and-conditions' },
       { label: 'flynas — about nasmiles', url: 'https://flynas.com/en/nasmiles/overview/about' },
     ],
   },
@@ -311,21 +311,22 @@ export const PROGRAMS = [
     country: 'AE',
     unit: 'point',
     homeCurrency: 'AED',
-    usd: { low: 0.204, median: 0.218, high: 0.272 },
+    usd: { low: 0.204, median: 0.218, high: 0.63 },
     confidence: 'high',
     blurb:
-      'Unusually large per-point value because points accrue slowly. Bank-published rates: AED 0.75 as cashback, AED 1.00 towards education fees, Nol top-ups and donations.',
+      'Unusually large per-point value because points accrue slowly. Bank-published rates: AED 0.75 as cashback, AED 1.00 towards education fees, Nol top-ups and donations. Transfers: 1 pt = 14 Avios, 7 Skywards miles or 10 Etihad Guest miles — only Avios aimed at premium QSuite awards beats cash; Skywards and Etihad transfers are poor value next to cashback.',
     bands: {
       low: 'Statement cashback (1 pt = AED 0.75)',
       median: 'Blended typical redemption',
-      high: 'Education, Nol & donations (1 pt = AED 1.00)',
+      high: 'Avios transfer (1:14) into off-peak QSuite awards',
     },
     scenarios: [
       { label: 'Statement cashback', detail: '1 Plus Point = AED 0.75, min 500 points', cpp: 20.4 },
       { label: 'Education / Nol / donations', detail: '1 Plus Point = AED 1.00', cpp: 27.2 },
+      { label: 'Avios 1:14 · QSuite off-peak', detail: '1 Plus Point = 14 Avios at ~4.5¢ off-peak QSuite value', cpp: 63 },
     ],
     sources: [
-      { label: 'Emirates NBD — redeeming Plus Points', url: 'https://www.emiratesnbd.com/en/help-and-support/redeeming-plus-points' },
+      { label: 'Emirates NBD — redeeming Plus Points (incl. transfer ratios)', url: 'https://www.emiratesnbd.com/en/help-and-support/redeeming-plus-points' },
     ],
   },
   {
@@ -395,7 +396,7 @@ export const PROGRAMS = [
     usd: { low: 0.00034, median: 0.00082, high: 0.00265 },
     confidence: 'high',
     blurb:
-      'The story flipped in 2026: new transfer partners — Qatar Airways Privilege Club at 17:1 and Etihad Guest at 22:1 — mean premium Avios redemptions now return ~3.7× the app cashback. Published fixed rates: cashback 380 pts = AED 1, noon 288 = AED 1, Amazon.ae/POS 303 = AED 1; Skywards stays 32:1.',
+      'The story flipped in 2026: a new Qatar Airways Privilege Club transfer at 17:1 means premium Avios redemptions now return ~3.7× the app cashback. Published fixed rates: cashback 380 pts = AED 1, noon 288 = AED 1, Amazon.ae/POS 303 = AED 1; Skywards 32:1 and Etihad Guest 22:1 (since 2022).',
     bands: {
       low: 'Skywards transfer (32:1) at typical mile value',
       median: 'Published fixed rates (cashback / noon blend)',
@@ -582,19 +583,20 @@ export const PROGRAMS = [
     country: 'AE',
     unit: 'point',
     homeCurrency: 'AED',
-    usd: { low: 0.0016, median: 0.0022, high: 0.003 },
-    confidence: 'provisional',
+    usd: { low: 0.0016, median: 0.00218, high: 0.003 },
+    confidence: 'medium',
     blurb:
-      'RAKBANK publishes no fixed rate — points redeem dynamically through its travel/shopping portal (min 10,000 points, valid 36 months). Range modelled from portal pricing; treat as indicative.',
+      'Points redeem through RAKBANK’s travel/shopping portal (min 10,000 points, valid 36 months). Anchor: RAKBANK’s Elevate World Elite page values 180,000 RAKrewards at AED 1,440 (AED 0.008/pt) as a travel-spend offset; other RAKBANK cards may redeem at different portal rates. Low and high remain modelled.',
     bands: {
       low: 'Merchandise & weaker portal pricing',
-      median: 'Travel portal redemptions (modelled)',
+      median: 'Elevate travel offset (180k pts = AED 1,440)',
       high: 'Well-priced flight/hotel redemptions',
     },
     scenarios: [
-      { label: 'Travel portal (modelled)', detail: '300+ airlines, 300k hotels; no fixed published rate', cpp: 0.22 },
+      { label: 'Travel offset · Elevate World Elite', detail: '180,000 pts = AED 1,440 credited against travel spend', cpp: 0.218 },
     ],
     sources: [
+      { label: 'RAKBANK — Elevate partner rewards', url: 'https://www.rakbank.ae/en/cards/credit-cards/elevate-partner-rewards' },
       { label: 'RAKrewards portal', url: 'https://rewards.rakbank.ae/rak/customer.html?action=rewards' },
       { label: 'MyMoneySouq — RAK Rewards', url: 'https://www.mymoneysouq.com/financial-blog/all-you-need-to-know-about-rak-rewards' },
     ],
@@ -636,23 +638,51 @@ export const PROGRAMS = [
     country: 'SA',
     unit: 'point',
     homeCurrency: 'SAR',
-    usd: { low: 0.0004, median: 0.00056, high: 0.00133 },
+    usd: { low: 0.00042, median: 0.00054, high: 0.001 },
     confidence: 'medium',
     blurb:
-      'Best used as a feeder into Saudia AlFursan (18–24 points per mile, with recurring 30–50% transfer bonuses). A Turkish Miles&Smiles route at 20:1 also exists and can compete during bonuses. Merchant redemptions vary by partner.',
+      'Best used as a feeder into Saudia AlFursan at a bank-published 24 points per mile, with recurring, time-limited 30–50% transfer bonuses (min 10,000 points). A Turkish Miles&Smiles route at 20:1 also exists and can compete during bonuses. Merchant redemptions vary by partner.',
     bands: {
       low: 'AlFursan transfer at 24:1, economy value',
-      median: 'AlFursan transfer at 18:1, typical value',
-      high: '18:1 with 50% transfer bonus into Business awards',
+      median: '24:1 with 30% bonus (recurring, time-limited), typical value',
+      high: '24:1 with 50% bonus (recurring, time-limited) into Business awards',
     },
     scenarios: [
-      { label: 'AlFursan 24:1 · economy', detail: '24 Mokafaa points = 1 mile at ~1¢', cpp: 0.04 },
-      { label: 'AlFursan 18:1 · typical', detail: '18 Mokafaa points = 1 mile at ~1¢', cpp: 0.056 },
-      { label: 'AlFursan 18:1 + 50% bonus · Business', detail: 'Effective 12 pts/mile into a ~1.6¢ Business reward', cpp: 0.133 },
+      { label: 'AlFursan 24:1 · economy', detail: '24 Mokafaa points = 1 mile at ~1¢', cpp: 0.042 },
+      { label: 'AlFursan 24:1 + 30% bonus · typical', detail: 'Effective ~18.5 pts/mile at ~1¢ during recurring bonus windows', cpp: 0.054 },
+      { label: 'AlFursan 24:1 + 50% bonus · Business', detail: 'Effective 16 pts/mile into a ~1.6¢ Business reward (time-limited)', cpp: 0.1 },
     ],
     sources: [
+      { label: 'Al Rajhi — AlFursan-Miles transfer (24:1)', url: 'https://www.alrajhibank.com.sa/en/Personal/Offers/CardsOffers/Mokafaa/AlFursan-Miles' },
       { label: 'Al Rajhi — AlFursan transfer', url: 'https://www.alrajhibank.com.sa/en/Personal/Offers/CardsOffers/Mokafaa/AlFursan' },
       { label: 'Saudia — Mokafaa partner page', url: 'https://www.saudia.com/pages/loyalty-program/alfursan-partners/financial-partners/mokafaa' },
+    ],
+  },
+  {
+    id: 'albilad-mukafaat',
+    name: 'Mukafaat',
+    owner: 'Bank Albilad',
+    type: 'bank',
+    country: 'SA',
+    unit: 'point',
+    homeCurrency: 'SAR',
+    usd: { low: 0.000167, median: 0.000333, high: 0.000533 },
+    confidence: 'medium',
+    blurb:
+      'No published SAR value per point; the first-party anchor is the AlFursan transfer at 30,000 Mukafaat points = 1,000 miles (30:1), so the range follows AlFursan mile values rather than a cash rate. Points accrue at up to 1 per SAR, so compare per 10,000 points, not per point. Albilad Travel Pass points are a separate programme with a different ratio.',
+    bands: {
+      low: 'AlFursan transfer at 30:1, Rewards+/extras value',
+      median: 'AlFursan transfer at 30:1, standard economy value',
+      high: 'AlFursan transfer at 30:1 into long-haul Business awards',
+    },
+    scenarios: [
+      { label: 'AlFursan 30:1 · extras', detail: '30,000 Mukafaat points = 1,000 miles at ~0.5¢', cpp: 0.0167 },
+      { label: 'AlFursan 30:1 · economy', detail: '30,000 Mukafaat points = 1,000 miles at ~1¢', cpp: 0.0333 },
+      { label: 'AlFursan 30:1 · Business', detail: '30,000 Mukafaat points = 1,000 miles into a ~1.6¢ Business reward', cpp: 0.0533 },
+    ],
+    sources: [
+      { label: 'Saudia — Mukafaat Albilad partner page', url: 'https://www.saudia.com/loyalty/alfursan-partners/financial-partners/mukafaat-albilad' },
+      { label: 'Bank Albilad — AlFursan partnership', url: 'https://www.bankalbilad.com.sa/en/about/news/Pages/alfursan-with-albilad-card.aspx' },
     ],
   },
   {
@@ -773,21 +803,23 @@ export const PROGRAMS = [
     country: 'QA',
     unit: 'point',
     homeCurrency: 'QAR',
-    usd: { low: 0.011, median: 0.0137, high: 0.0185 },
+    usd: { low: 0.0055, median: 0.0137, high: 0.0185 },
     confidence: 'high',
     blurb:
-      'Bank-published anchor: 20 points = QAR 1 across 1,500+ outlets, bills and top-ups. Conversions to Avios (Privilege Club) can beat that when aimed at QSuite awards.',
+      'Bank-published anchors: 20 points = QAR 1 at 1,500+ merchants & ATM; utility bills and top-ups (Kahramaa, Ooredoo, Vodafone, Qatar Cool, Q Post) at 50 points = QAR 1; Avios at 2 points = 1 Avios, which beats both when aimed at premium Privilege Club awards.',
     bands: {
-      low: 'Weaker partner redemptions',
-      median: 'Merchant & bill payments (20 pts = QAR 1)',
-      high: 'Avios conversion aimed at premium awards',
+      low: 'Utility bills & top-ups (50 pts = QAR 1)',
+      median: 'Merchants & ATM (20 pts = QAR 1)',
+      high: 'Avios conversion (2:1) aimed at premium awards',
     },
     scenarios: [
-      { label: 'Weaker partners', detail: 'Below-par outlet redemptions', cpp: 1.1 },
-      { label: 'Merchants & bills', detail: '20 points = QAR 1 at 1,500+ outlets', cpp: 1.37 },
-      { label: 'Avios conversion', detail: 'Into Privilege Club QSuite sweet spots', cpp: 1.85 },
+      { label: 'Utility bills & top-ups', detail: '50 points = QAR 1 (Kahramaa, Ooredoo, Vodafone…)', cpp: 0.55 },
+      { label: 'Merchants & ATM', detail: '20 points = QAR 1 at 1,500+ outlets', cpp: 1.37 },
+      { label: 'Avios 2:1 · premium award', detail: '2 points = 1 Avios at ~3.7¢ premium-cabin value', cpp: 1.85 },
     ],
     sources: [
+      { label: 'QNB — Life Rewards to Avios (2:1)', url: 'https://mob.qnb.com/sites/qnb/qnbqatar/page/en/enqmiles.html' },
+      { label: 'QNB — utility payments with Life Rewards', url: 'https://mob.qnb.com/sites/qnb/qnbqatar/page/en/enutilitypayment.html' },
       { label: 'QNB — redeem Life Rewards', url: 'https://qnb.com/sites/qnb/qnbqatar/page/en/enredeemliferewards.html' },
       { label: 'QNB Life Rewards FAQ', url: 'https://www.qnb.com/sites/qnb/qnbqatar/page/en/enfaqsliferewards.html' },
     ],

@@ -1,7 +1,7 @@
 # PointsWorth
 
 Valuation site for airline miles and bank reward points across the Gulf and
-Türkiye (31 programmes, 6 markets). Vite + React, no UI libraries, hand-rolled
+Türkiye (32 programmes, 6 markets). Vite + React, no UI libraries, hand-rolled
 dark dashboard CSS. The **dataset is the product**; the site is a thin,
 beautiful shell around `src/data/programs.js`.
 
@@ -75,16 +75,18 @@ where tasks are independent:
 - Transfer ratios in the dataset (keep derived values consistent — the
   auditor checks): Mashreq→Skywards 32:1, →Etihad 22:1, →Avios 17:1 ·
   CBD→Skywards/Etihad 20:1 · DIB→Avios/Etihad 20:1 · Amex UAE 2:1 ·
-  Amex KSA→AlFursan 2:1 · Mokafaa→AlFursan 18–24:1
-  (recurring 30–50% bonuses) · FAB→Skywards 16:1, →Etihad 12:1 ·
+  Amex KSA→AlFursan 2:1 · Mokafaa→AlFursan 24:1
+  (recurring 30–50% bonuses) · Albilad Mukafaat→AlFursan 30:1 ·
+  ENBD Plus→Avios 1:14, →Skywards 1:7, →Etihad 1:10 · QNB→Avios 2:1 · FAB→Skywards 16:1, →Etihad 12:1 ·
   EI SmartMiles→Skywards 10:1, →Etihad 4:1 · SNB LAK→AlFursan 7:1 ·
   Doha Miles→Avios 1:0.8. (Citi UAE publishes no
   Skywards ratio — not valued; SC 360° transfers ended 1 Apr 2026.)
 - Co-brand cards (ENBD/EI Skywards, ADCB/ADIB Etihad, QNB/CBQ/Doha Bank Qatar
   Airways) earn airline miles directly → they are the airline's entry, never a
   new bank entry.
-- Excluded for lack of any anchor: QIB Absher, Dukhan DAwards, Bank Albilad
-  Mukafaat, Alinma Mazaya. Riyadh Air **Sfeer** is provisional until it
+- Excluded for lack of any anchor: QIB Absher, Dukhan DAwards, Alinma
+  **akthr** (ex-Mazaya; only anchor is 24 akthr → 1 nasmile, and nasmiles has
+  no published value). Bank Albilad Mukafaat added Dec 2026 (30:1 AlFursan). Riyadh Air **Sfeer** is provisional until it
   publishes redemption values (full rollout during 2026) — recheck each cycle.
 
 ## Roadmap (agreed direction, pick up freely)

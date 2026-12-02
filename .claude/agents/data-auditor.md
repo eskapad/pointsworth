@@ -25,7 +25,8 @@ to investigate, not noise.
   Mashreq's 32:1 Skywards scenarios must divide a value from skywards.usd's
   range by 32 (±rounding) — a scenario citing a mile value above the anchor's
   high is a finding. Same for CBD 20:1, DIB 20:1, Amex UAE 2:1,
-  Amex KSA 2:1, Mokafaa 18–24:1.
+  Amex KSA 2:1, Mokafaa 24:1 (+30–50% bonus windows), Albilad 30:1,
+  ENBD Plus→Avios 1:14, QNB→Avios 2:1.
 - **Peg math**: spot-convert three programmes' home-currency claims in blurbs/
   scenarios back to their usd values.
 - **Plausibility bands**: airline miles outside 0.3–5¢/mile, or a bank point

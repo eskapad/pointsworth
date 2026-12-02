@@ -146,9 +146,10 @@ export default function App() {
             <strong>Co-brand cards:</strong> many Gulf cards earn airline miles directly instead
             of bank points — Emirates NBD and Emirates Islamic Skywards cards, ADCB and ADIB
             Etihad cards, QNB / CBQ / Doha Bank Qatar Airways cards. For those, value the miles
-            with the airline’s entry above. <strong>Not yet listed:</strong> QIB Absher, Dukhan
-            DAwards, Bank Albilad Mukafaat and Alinma Mazaya publish no redemption rates at all;
-            they’ll be added when a reliable anchor exists.
+            with the airline’s entry above. <strong>Not yet listed:</strong> QIB Absher and Dukhan
+            DAwards publish no redemption rates at all, and Alinma akthr’s only anchor is a
+            transfer into flynas nasmiles, which itself has no published value; they’ll be added
+            when a reliable anchor exists.
           </p>
           <p className="disclaimer">
             PointsWorth is an independent guide. Estimates only — not financial advice, and not

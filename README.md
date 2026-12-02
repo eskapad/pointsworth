@@ -53,7 +53,7 @@ from two anchors:
 
 - **Published redemption rates** — bank cashback tables (e.g. FAB 1 pt =
   AED 0.007, QNB 20 pts = QAR 1, SAB 1,000 pts = SAR 70–100) and transfer
-  ratios (Mashreq 32 pts → 1 Skywards mile, Mokafaa 18–24 pts → 1 AlFursan
+  ratios (Mashreq 32 pts → 1 Skywards mile, Mokafaa 24 pts → 1 AlFursan
   mile, Amex UAE 2 MR → 1 Skywards mile).
 - **Modelled award scenarios** — pricing a real route in points + fees
   against the cash fare for the same seat, e.g. DOH→LHR QSuite off-peak at
@@ -73,12 +73,14 @@ QNB/CBQ/Doha Bank Qatar Airways cards) earn airline miles directly — value
 those with the airline's entry, not a bank entry.
 
 **Deliberately not listed** (no published redemption rate anywhere, no reliable
-anchor to model from): QIB Absher, Dukhan Bank DAwards, Bank Albilad Mukafaat,
-Alinma Mazaya. RAKrewards and Riyadh Air Sfeer are included but flagged
-`provisional` because their ranges are modelled, not published.
+anchor to model from): QIB Absher, Dukhan Bank DAwards, Alinma akthr (formerly
+Mazaya; its only anchor is a transfer into flynas nasmiles, which has no
+published value). Riyadh Air Sfeer and flynas nasmiles are included but flagged
+`provisional` because their values are modelled, not published.
 (EI SmartMiles, Gulf Air Falconflyer and Doha Miles graduated from provisional
-in the August 2026 refresh, flynas nasmiles in November 2026, when published
-anchors appeared.)
+in the August 2026 refresh and RAKrewards in December 2026, when published
+anchors appeared. flynas nasmiles graduated in November 2026 but went back to
+provisional in December when flynas withdrew its published SAR rate.)
 
 **August 2026 refresh highlights:** Emirates Skywards' May 2026 devaluation
 (premium Classic/Upgrade Rewards +15%) trimmed the high end of Skywards and
@@ -94,6 +96,14 @@ Standard Chartered 360° lost airline/hotel transfers (ended 1 Apr 2026);
 Citi UAE re-anchored on its own published rates (no Skywards ratio is
 published, so transfers are no longer valued) and upgraded to `high`;
 ADCB TouchPoints low/high re-anchored on ADCB's published schedule.
+
+**December 2026 refresh highlights:** Bank Albilad Mukafaat added (Saudia
+publishes 30,000 pts → 1,000 AlFursan miles); RAKrewards left provisional on
+RAKBANK's published 180,000 pts = AED 1,440 example; flynas nasmiles went back
+to provisional (its new Reward Miles terms drop the SAR rate); Emirates NBD
+Plus Points gained a valued Avios route (1:14); Al Rajhi Mokafaa re-based on the
+bank-published 24:1 (the 18:1 figure had no source); QNB's low end re-anchored
+on its 50 pts = QAR 1 bill rate, and its high end on the published 2:1 Avios ratio.
 
 ## Docker
 
